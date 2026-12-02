@@ -1,7 +1,10 @@
 .lion-box-layout {
     width: 100%;
     box-sizing: border-box;
-    padding: 2%;
+    padding: 1%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 .lion-box-title {
@@ -9,7 +12,7 @@
     color: #4f4a45;
     text-align: center;
     padding: 12px;
-    margin: 0 0 12px 0;
+    margin: 0 0 6px 0;
     box-sizing: border-box;
     font-size: 20px;
     font-family: Georgia, serif;
@@ -19,8 +22,8 @@
 
 .lion-box-row {
     display: flex;
-    gap: 4%;
-    margin: 0 0 12px 0;
+    gap: 1%;
+    margin: 0 0 6px 0;
 }
 
 .lion-box {
@@ -30,14 +33,15 @@
     box-sizing: border-box;
     padding: 0 !important;
     margin: 0 !important;
-    border: none;
+    border: none !important;
+    overflow: hidden;
 }
 
 .lion-box-row .lion-box {
-    width: 48%;
+    width: 49.5%;
 }
 
-.lion-box-subtitle {
+.lion-box > .lion-box-subtitle {
     display: block;
     width: 100%;
     background: #97acbc;
