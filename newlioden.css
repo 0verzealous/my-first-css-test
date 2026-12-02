@@ -1,7 +1,7 @@
 .lion-box-layout {
     width: 100%;
     box-sizing: border-box;
-    padding: 3%;
+    padding: 2%;
     background: url("https://i.postimg.cc/tRMv1d1f/Untitled-design-(1).png") center center / cover no-repeat !important;
 }
 
@@ -9,16 +9,19 @@
     background: #97acbc;
     color: #4f4a45;
     text-align: center;
-    padding: 15px;
-    margin-bottom: 20px;
+    padding: 12px;
+    margin: 0 0 12px 0;
     box-sizing: border-box;
-    font-size: 18px;
+    font-size: 20px;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
 .lion-box-row {
     display: flex;
-    gap: 8%;
-    margin-bottom: 20px;
+    gap: 4%;
+    margin: 0 0 12px 0;
 }
 
 .lion-box {
@@ -26,26 +29,41 @@
     min-width: 0;
     background: #d9e2ea;
     box-sizing: border-box;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none;
 }
 
 .lion-box-row .lion-box {
-    width: 46%;
+    width: 48%;
 }
 
 .lion-box-subtitle {
+    display: block;
+    width: 100%;
     background: #97acbc;
     color: #4f4a45;
     text-align: center;
-    padding: 15px;
+    padding: 12px;
+    margin: 0 !important;
     box-sizing: border-box;
+    border: none;
     border-bottom: 1px solid #c7d0d0;
+    font-size: 20px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
 
 .lion-box-content {
+    display: block;
+    width: 100%;
     height: 100px;
     overflow-y: auto;
-    padding: 15px;
+    padding: 12px;
+    margin: 0 !important;
     box-sizing: border-box;
     color: #4f4a45;
+    background: #d9e2ea;
     text-align: left;
 }
