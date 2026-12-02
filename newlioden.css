@@ -5,12 +5,12 @@
     background-position: center center;
     background-size: 150% auto;
     background-repeat: no-repeat;
-    background-color: #c7d0d0;
+    background-color: #c7cdc9;
 }
 
 .lion-box-title {
-    background: #97acbc;
-    color: #4f4a45;
+    background: #45595a;
+    color: #c7cdc9;
     text-align: center;
     padding: 12px;
     margin: 0 0 6px 0;
@@ -30,7 +30,7 @@
 .lion-box {
     width: 100%;
     min-width: 0;
-    background: #d9e2ea;
+    background: #c7cdc9;
     box-sizing: border-box;
     padding: 0 !important;
     margin: 0 !important;
@@ -45,14 +45,14 @@
 .lion-box > .lion-box-subtitle {
     display: block;
     width: 100%;
-    background: #97acbc;
-    color: #493b35;
+    background: #45595a;
+    color: #c7cdc9;
     text-align: center;
     padding: 12px;
     margin: 0 !important;
     box-sizing: border-box;
     border: none;
-    border-bottom: 1px solid #c7d0d0;
+    border-bottom: 1px solid #c7cdc9;
     font-size: 21px;
     font-family: Georgia, "Times New Roman", serif;
     font-weight: bold;
@@ -67,8 +67,8 @@
     padding: 12px;
     margin: 0 !important;
     box-sizing: border-box;
-    color: #4f4542;
-    background: #d9e2ea;
+    color: #45595a;
+    background: #c7cdc9;
     text-align: left;
     font-family: Georgia, "Times New Roman", serif;
     font-size: 15px;
@@ -80,7 +80,7 @@
     font-family: Georgia, "Times New Roman", serif;
     font-size: 12px;
     font-style: italic;
-    color: #4f4542;
+    color: #45595a;
     margin: 6px 0 0 0;
     padding: 0;
 }
